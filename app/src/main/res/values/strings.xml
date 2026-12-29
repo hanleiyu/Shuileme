@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">睡了么</string>
+    <string name="channel_brush">刷牙提醒</string>
+    <string name="channel_alarm">睡觉闹钟</string>
+    <string name="channel_lan">局域网同步</string>
+    <string name="brush_notice_title">刷牙提醒</string>
+    <string name="brush_notice">刷牙时间到 · 准备洗漱睡觉啦</string>
+    <string name="alarm_notice_title">睡觉闹钟</string>
+    <string name="alarm_notice">睡觉时间到 · 双方就位后同步早睡</string>
+</resources>
